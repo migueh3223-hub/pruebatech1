@@ -1,0 +1,662 @@
+:root {
+    /* Colores principales */
+    --color-bg: #0F1720;
+    --color-surface: #1A2535;
+    --color-footer: #131D2A;
+
+    /* Colores de texto */
+    --color-text: #FFFFFF;
+    --color-muted: #94A3B8;
+
+    /* Colores de interacción */
+    --color-accent: #FFB347;
+    --color-on-accent: #0F1720;
+    --color-error: #FF6B6B;
+
+    /* Tipografía */
+    --font-family: 'Poppins', sans-serif;
+
+    /* Bordes */
+    --radius-pill: 999px;
+    --radius-card: 20px;
+}
+header{
+    display: flex;
+    align-items: center;
+background-color:var(--color-surface);
+color:var( --color-text);
+padding: 16px 24px;
+font-family: var(--font-family);
+}
+/*border radius redondea la imagen tanto como quiera y object fit indica como debe ajustarse la imagen*/
+header img{
+    width: 50px;
+    height: 50px;
+    border-radius: 40%;
+    object-fit: cover;
+}
+/*el list-style none me sirve para borrar los puntos de la lista desordenada gap es el espaciado pading es el borde relleno y margin el margen*/
+nav{
+    margin-left: auto;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color:var(--color-text);
+    text-decoration: none;
+    font-weight: 500;
+}
+body{
+    font-family: var(--font-family);
+    background-color: var(--color-bg);
+    color: var(--color-text)
+
+}
+.hero {
+     padding: 6rem 7rem;
+}
+.hero h1 {
+    font-size: 48px;
+}
+.hero p {
+    color: var(--color-muted);
+}
+
+.nosotros {
+    padding: 7rem 20 rem;
+}
+
+
+/* ==========================================
+   1. VARIABLES GENERALES
+   ========================================== */
+
+/* :root permite declarar variables que se pueden usar en todo el CSS */
+:root {
+    /* Color del fondo general de la página */
+    --color-bg: #0F1720;
+
+    /* Color de las tarjetas y superficies */
+    --color-surface: #1A2535;
+
+    /* Color de fondo del pie de página */
+    --color-footer: #131D2A;
+
+    /* Color de acento para destacar elementos */
+    --color-accent: #FFB347;
+
+    /* Color principal de los textos */
+    --color-text: #FFFFFF;
+
+    /* Color para párrafos y textos secundarios */
+    --color-muted: #94A3B8;
+
+    /* Color del texto que aparece sobre el fondo de acento */
+    --color-on-accent: #0F1720;
+
+    /* Color que representa errores en formularios */
+    --color-error: #FF6B6B;
+
+    /* Radio muy redondeado para botones y etiquetas */
+    --radius-pill: 999px;
+
+    /* Radio de las esquinas de las tarjetas */
+    --radius-card: 20px;
+}
+
+
+/* ==========================================
+   2. CONFIGURACIÓN GENERAL
+   ========================================== */
+
+/* El selector universal (*) aplica estos estilos a todos los elementos */
+* {
+    /* Elimina los márgenes predeterminados del navegador */
+    margin: 0;
+
+    /* Elimina los espacios internos predeterminados */
+    padding: 0;
+
+    /* Incluye padding y borde dentro del ancho y alto del elemento */
+    box-sizing: border-box;
+}
+
+/* Configuración del desplazamiento de la página */
+html {
+    /* Hace que el desplazamiento entre secciones sea suave */
+    scroll-behavior: smooth;
+}
+
+/* Estilos generales del cuerpo de la página */
+body {
+    /* Establece la fuente Poppins para todo el sitio */
+    font-family: 'Poppins', sans-serif;
+
+    /* Aplica el color de fondo definido en las variables */
+    background-color: var(--color-bg);
+
+    /* Aplica el color principal a los textos */
+    color: var(--color-text);
+
+    /* Define el espacio vertical entre líneas de texto */
+    line-height: 1.6;
+    header img{
+    width: 50px;
+    height: 50px;
+    border-radius: 40%;
+    object-fit: cover;
+}
+}
+
+
+/* ==========================================
+   3. ENCABEZADO Y NAVEGACIÓN
+   ========================================== */
+
+/* Selecciona el encabezado principal */
+header {
+    /* Hace que ocupe todo el ancho disponible */
+    width: 100%;
+
+    /* Agrega espacio interno: 20px arriba/abajo y 8% a los lados */
+    padding: 20px 8%;
+
+    /* Aplica el color de fondo de las superficies */
+    background-color: var(--color-surface);
+
+    /* Activa Flexbox para organizar los elementos */
+    display: flex;
+
+    /* Separa el logo y el menú hacia los extremos */
+    justify-content: space-between;
+
+    /* Centra verticalmente los elementos */
+    align-items: center;
+
+    /* Permite que los elementos bajen de línea si no caben */
+    flex-wrap: wrap;
+
+    /* Define el espacio entre los elementos */
+    gap: 20px;
+}
+
+/* Selecciona las imágenes que estén dentro del encabezado */
+header img {
+    /* Limita el ancho máximo del logo */
+    max-width: 150px;
+
+    /* Mantiene la altura proporcional de la imagen */
+    height: auto;
+
+    /* Ajusta la imagen sin deformarla */
+    object-fit: contain;
+}
+
+/* Selecciona el título dentro del encabezado */
+header h1 {
+    /* Aplica el color principal del texto */
+    color: var(--color-text);
+
+    /* Define el tamaño del título */
+    font-size: 1.8rem;
+}
+
+/* Selecciona la lista de enlaces del menú */
+nav ul {
+    /* Organiza los enlaces horizontalmente */
+    display: flex;
+
+    /* Centra verticalmente los enlaces */
+    align-items: center;
+
+    /* Separa los enlaces 25 píxeles */
+    gap: 25px;
+
+    /* Elimina los puntos de la lista */
+    list-style: none;
+}
+
+/* Selecciona los enlaces del menú */
+nav a {
+    /* Define el color de los enlaces */
+    color: var(--color-text);
+
+    /* Elimina el subrayado de los enlaces */
+    text-decoration: none;
+
+    /* Establece el grosor del texto */
+    font-weight: 500;
+
+    /* Hace suave el cambio de color */
+    transition: color 0.3s ease;
+}
+
+/* Aplica estilos cuando el cursor pasa sobre un enlace */
+nav a:hover {
+    /* Cambia el enlace al color de acento */
+    color: var(--color-accent);
+}
+
+
+/* ==========================================
+   4. SECCIÓN HERO
+   ========================================== */
+
+/* Selecciona la sección que tiene la clase hero */
+.hero {
+    /* Establece una altura mínima de 450 píxeles */
+    min-height: 450px;
+
+    /* Agrega espacio interno arriba/abajo y a los lados */
+    padding: 100px 8%;
+
+    /* Activa Flexbox */
+    display: flex;
+
+    /* Organiza los elementos uno debajo del otro */
+    flex-direction: column;
+
+    /* Centra los elementos verticalmente */
+    justify-content: center;
+
+    /* Alinea los elementos al inicio horizontalmente */
+    align-items: flex-start;
+
+    /* Separa los elementos 20 píxeles */
+    gap: 20px;
+
+    /* Aplica el color de fondo general */
+    background-color: var(--color-bg);
+}
+
+/* Selecciona los títulos h1 dentro de hero */
+.hero h1 {
+    /* Limita el ancho del título */
+    max-width: 750px;
+
+    /* Ajusta el tamaño del título según el tamaño de pantalla */
+    font-size: clamp(2.2rem, 5vw, 4rem);
+
+    /* Define la separación entre las líneas del título */
+    line-height: 1.2;
+
+    /* Establece el grosor de la letra */
+    font-weight: 700;
+}
+
+/* Selecciona los span que estén dentro del título de hero */
+.hero h1 span {
+    /* Resalta esa parte del título con el color de acento */
+    color: var(--color-accent);
+}
+
+/* Selecciona los párrafos dentro de hero */
+.hero p {
+    /* Limita el ancho del párrafo para facilitar su lectura */
+    max-width: 600px;
+
+    /* Aplica un color secundario al párrafo */
+    color: var(--color-muted);
+
+    /* Define el tamaño del texto */
+    font-size: 1.1rem;
+}
+
+
+/* ==========================================
+   5. ESTILOS GENERALES DE LAS SECCIONES
+   ========================================== */
+
+/* Selecciona todas las secciones que estén dentro de main */
+main section {
+    /* Agrega espacio interno a cada sección */
+    padding: 70px 8%;
+}
+
+/* Selecciona los títulos h2 de las secciones */
+main section h2 {
+    /* Separa el título del contenido que viene después */
+    margin-bottom: 20px;
+
+    /* Define el tamaño del título */
+    font-size: 2rem;
+
+    /* Aplica el color de acento */
+    color: var(--color-accent);
+}
+
+/* Selecciona los párrafos de las secciones */
+main section p {
+    /* Aplica un color secundario */
+    color: var(--color-muted);
+
+    /* Separa los párrafos de los elementos siguientes */
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   6. SECCIÓN NOSOTROS
+   ========================================== */
+
+/* Selecciona elementos con clase nosotros o ID nosotros */
+.nosotros,
+#nosotros {
+    /* Aplica un fondo diferente al fondo general */
+    background-color: var(--color-surface);
+
+    /* Agrega espacio interno a la sección */
+    padding: 70px 8%;
+
+    /* Redondea las esquinas usando la variable definida */
+    border-radius: var(--radius-card);
+
+    /* Agrega espacio exterior arriba y abajo */
+    margin: 30px auto;
+
+    /* Ocupa el 84% del ancho disponible */
+    width: 84%;
+}
+
+/* Selecciona los párrafos de Nosotros */
+.nosotros p,
+#nosotros p {
+    /* Evita que el texto ocupe demasiado ancho */
+    max-width: 800px;
+
+    /* Mejora la separación entre líneas */
+    line-height: 1.8;
+}
+
+
+/*7. SECCIÓN ESPACIOS*/
+
+/* Selecciona la sección Espacios por clase o ID */
+.espacios,
+#espacios {
+    /* Agrega espacio interno */
+    padding: 70px 8%;
+}
+
+/* Selecciona las listas dentro de Espacios */
+.espacios ul,
+#espacios ul {
+    /* Activa CSS Grid para organizar las tarjetas */
+    display: grid;
+
+    /* Crea columnas que se adaptan al espacio disponible */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    /* Separa las tarjetas */
+    gap: 25px;
+
+    /* Elimina los puntos de la lista */
+    list-style: none;
+
+    /* Separa la lista del título */
+    margin-top: 30px;
+}
+
+/* Estilos de los elementos de la lista y tarjetas */
+.espacios li,
+#espacios li,
+.card {
+    /* Aplica el color de fondo de las tarjetas */
+    background-color: var(--color-surface);
+
+    /* Agrega espacio interno */
+    padding: 30px;
+
+    /* Redondea las esquinas */
+    border-radius: var(--radius-card);
+
+    /* Agrega un borde sutil y semitransparente */
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    /* Suaviza los cambios de posición y borde */
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto cuando el cursor pasa sobre una tarjeta */
+.espacios li:hover,
+#espacios li:hover,
+.card:hover {
+    /* Mueve la tarjeta ligeramente hacia arriba */
+    transform: translateY(-5px);
+
+    /* Cambia el borde al color de acento */
+    border-color: var(--color-accent);
+}
+
+
+/*8. BOTONES */
+
+/* Selecciona botones y elementos con las clases indicadas */
+button,
+.btn,
+.boton {
+    /* Permite aplicar dimensiones y espacios como un bloque */
+    display: inline-block;
+
+    /* Aplica el color de acento al fondo */
+    background-color: var(--color-accent);
+
+    /* Aplica un color oscuro al texto del botón */
+    color: var(--color-on-accent);
+
+    /* Agrega espacio interno */
+    padding: 12px 25px;
+
+    /* Elimina el borde predeterminado */
+    border: none;
+
+    /* Redondea completamente las esquinas */
+    border-radius: var(--radius-pill);
+
+    /* Usa la misma fuente del resto de la página */
+    font-family: inherit;
+
+    /* Hace que el texto sea seminegrita */
+    font-weight: 600;
+
+    /* Elimina el subrayado si es un enlace */
+    text-decoration: none;
+
+    /* Cambia el cursor para indicar que se puede hacer clic */
+    cursor: pointer;
+
+    /* Suaviza los efectos al interactuar */
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Efecto al pasar el cursor sobre el botón */
+button:hover,
+.btn:hover,
+.boton:hover {
+    /* Eleva ligeramente el botón */
+    transform: translateY(-3px);
+
+    /* Reduce un poco la opacidad */
+    opacity: 0.9;
+}
+
+
+/* 9. FORMULARIOS
+/* Selecciona campos de texto, áreas de texto y listas desplegables */
+input,
+textarea,
+select {
+    /* Hace que el campo ocupe todo el ancho disponible */
+    width: 100%;
+
+    /* Agrega espacio interno */
+    padding: 14px 18px;
+
+    /* Agrega separación exterior */
+    margin: 10px 0;
+
+    /* Define el borde del campo */
+    border: 1px solid var(--color-muted);
+
+    /* Redondea las esquinas */
+    border-radius: var(--radius-pill);
+
+    /* Aplica el fondo de las superficies */
+    background-color: var(--color-surface);
+
+    /* Define el color del texto */
+    color: var(--color-text);
+
+    /* Usa la fuente general */
+    font-family: inherit;
+
+    /* Elimina el contorno predeterminado del navegador */
+    outline: none;
+}
+
+/* Estilos específicos para áreas de texto */
+textarea {
+    /* Establece una altura mínima */
+    min-height: 120px;
+
+    /* Aplica esquinas menos redondeadas */
+    border-radius: 15px;
+
+    /* Permite cambiar la altura verticalmente */
+    resize: vertical;
+}
+
+/* Estilos cuando el usuario selecciona un campo */
+input:focus,
+textarea:focus,
+select:focus {
+    /* Cambia el borde al color de acento */
+    border-color: var(--color-accent);
+}
+
+/* Selecciona campos que no cumplen sus reglas de validación */
+input:invalid {
+    /* Muestra el borde en color de error */
+    border-color: var(--color-error);
+}
+
+
+/* ==========================================
+   10. PIE DE PÁGINA
+   ========================================== */
+
+/* Selecciona el pie de página */
+footer {
+    /* Aplica el color específico del footer */
+    background-color: var(--color-footer);
+
+    /* Agrega espacio interno */
+    padding: 35px 8%;
+
+    /* Centra el texto */
+    text-align: center;
+}
+
+/* Selecciona los párrafos del pie de página */
+footer p {
+    /* Aplica el color secundario */
+    color: var(--color-muted);
+}
+
+
+/*
+   11. DISEÑO RESPONSIVE
+   Adapta la página a pantallas pequeñas.
+
+/* Estas reglas se aplican cuando la pantalla mide 768px o menos */
+@media (max-width: 768px) {
+
+    /* Cambia la distribución del encabezado */
+    header {
+        /* Coloca los elementos uno debajo del otro */
+        flex-direction: column;
+
+        /* Centra el contenido */
+        text-align: center;
+
+        /* Reduce el espacio interno */
+        padding: 20px;
+    }
+
+    /* Ajusta la navegación */
+    nav ul {
+        /* Centra los enlaces */
+        justify-content: center;
+
+        /* Permite que los enlaces bajen de línea */
+        flex-wrap: wrap;
+
+        /* Reduce la separación entre enlaces */
+        gap: 15px;
+    }
+
+    /* Ajusta la sección principal */
+    .hero {
+        /* Reduce la altura mínima */
+        min-height: 350px;
+
+        /* Reduce el espacio interno */
+        padding: 60px 7%;
+
+        /* Centra los elementos */
+        align-items: center;
+
+        /* Centra el texto */
+        text-align: center;
+    }
+
+    /* Ajusta el espacio de las secciones */
+    main section {
+        /* Reduce el espacio interno */
+        padding: 45px 7%;
+    }
+
+    /* Ajusta Nosotros en pantallas pequeñas */
+    .nosotros,
+    #nosotros {
+        /* Aumenta el ancho disponible */
+        width: 90%;
+
+        /* Reduce el espacio interno */
+        padding: 40px 7%;
+    }
+
+    /* Reduce el tamaño de los títulos */
+    main section h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/* Estas reglas se aplican en pantallas de 480px o menos */
+@media (max-width: 480px) {
+
+    /* Organiza los enlaces del menú verticalmente */
+    nav ul {
+        flex-direction: column;
+
+        /* Reduce el espacio entre enlaces */
+        gap: 10px;
+    }
+
+    /* Reduce el tamaño del título principal */
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    /* Muestra las tarjetas de espacios en una sola columna */
+    .espacios ul,
+    #espacios ul {
+        grid-template-columns: 1fr;
+    }
+}
